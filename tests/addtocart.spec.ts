@@ -15,5 +15,5 @@ await productdetailspage.setQuantity(3);
 await productdetailspage.clickaddtocart();
 await productdetailspage.clickshoppingcart();
 await productdetailspage.clickviewcart()
-await page.pause()
+
 })
