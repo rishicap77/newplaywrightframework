@@ -1,0 +1,72 @@
+[
+  {
+    id: 8749586,
+    name: 'Sita Gupta',
+    email: 'sita_gupta_21437@agarwal.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8749585,
+    name: 'Diya Chopra',
+    email: 'diya_chopra_8044@joshi.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8749583,
+    name: 'Atharv Gupta',
+    email: 'atharv_gupta_45095@bose.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8749582,
+    name: 'Ananya Kapoor',
+    email: 'ananya_kapoor_27843@menon.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8749579,
+    name: 'Shanti Joshi',
+    email: 'shanti_joshi_30476@bose.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8749578,
+    name: 'Aadhya Rao',
+    email: 'aadhya_rao_59055@bose.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8749573,
+    name: 'Dhruv Banerjee',
+    email: 'dhruv_banerjee_81719@patel.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8749572,
+    name: 'Uma Singh',
+    email: 'uma_singh_664@naidu.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8749571,
+    name: 'Kavya Banerjee',
+    email: 'kavya_banerjee_21466@rao.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8749570,
+    name: 'Aditya Desai',
+    email: 'aditya_desai_41466@rao.example',
+    gender: 'male',
+    status: 'inactive'
+  }
+]

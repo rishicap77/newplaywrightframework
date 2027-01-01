@@ -1,0 +1,14 @@
+{
+  id: 8750318,
+  name: 'joy simon 2',
+  email: 'joysimon21798816897123@yopmail.com',
+  gender: 'male',
+  status: 'active'
+}
+{
+  id: 8750318,
+  name: 'joy simon 2',
+  email: 'joysimon21798816897123@yopmail.com',
+  gender: 'female',
+  status: 'inactive'
+}

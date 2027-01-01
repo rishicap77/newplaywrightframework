@@ -1,0 +1,7 @@
+{
+  id: 8750316,
+  name: 'joy1798816892982',
+  email: 'joysimon21798816892982@yopmail.com',
+  gender: 'female',
+  status: 'inactive'
+}

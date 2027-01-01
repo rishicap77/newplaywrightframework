@@ -1,0 +1,10 @@
+Map(8) {
+  'imagecount' => 5,
+  'productname' => 'MacBook',
+  'Brand' => 'Apple',
+  'Product Code' => 'Product 16',
+  'Reward Points' => '600',
+  'Availability' => 'Out Of Stock',
+  'pricevalue' => '$602.00',
+  'Ex Tax' => '$500.00'
+}
