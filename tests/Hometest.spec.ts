@@ -12,16 +12,16 @@ test.beforeEach(async({page})=>{
     homepage=new Homepage(page);
 })
 
-test('homepage title verfication',async()=>{
+test('@smoke homepage title verfication',async()=>{
    let title=await  homepage.homepagetitle();
    expect(title).toBe('My Account');
 })
 
-test('logout link verification',async()=>{
+test('@smoke logout link verification',async()=>{
    expect(await homepage.logoutlinkexist()).toBeTruthy();
 })
 
-test('homepage headers verfication',async()=>{
+test('@smoke homepage headers verfication',async()=>{
    let headers=await homepage.homeheaderstext();
    expect(headers).toHaveLength(4);
    expect(headers).toEqual([

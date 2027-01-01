@@ -7,24 +7,24 @@ test.beforeEach(async({loginpage})=>{
 await loginpage.launchurl();
 })
 
-test('verify page title',async({loginpage})=>{
+test('@smoke verify page title',async({loginpage})=>{
  let title= await loginpage.getpagetitle();
  expect(title).toBe('Account Login')
 })
 
-test('verify forgottenpassword link exists',async({loginpage})=>{
+test('@smoke verify forgottenpassword link exists',async({loginpage})=>{
  let status= await loginpage.forgotpasswordexist();
  expect(status).toBeTruthy()
 })
 
-test('login with valid credentials',async({loginpage,homepage})=>{
+test('@smoke login with valid credentials',async({loginpage,homepage})=>{
   await loginpage.loginuser(process.env.USER_NAME!,process.env.USER_PASS!)
 let status=await homepage.myaccountexist();
 expect(status).toBeTruthy();
 })
 
 
-test('fixtures using data driven login with invalid credentials',async({loginpage,testdatacsv})=>{
+test('@smoke fixtures using data driven login with invalid credentials',async({loginpage,testdatacsv})=>{
   for(let data of testdatacsv){
     await loginpage.loginuser(data.username,data.password);
   expect(await loginpage.loginerrorexiist()).toBeTruthy()
