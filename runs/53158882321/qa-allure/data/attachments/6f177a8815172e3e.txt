@@ -1,0 +1,8 @@
+{
+  id: 8750329,
+  name: 'joy simon 2',
+  email: 'joysimon21798817436473@yopmail.com',
+  gender: 'male',
+  status: 'active'
+}
+{ message: 'Resource not found' }

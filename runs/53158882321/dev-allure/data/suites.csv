@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","763","@smoke verify page title","chromium","2027-01-01","passed","2027-01-01","","Loginfixtest.spec.ts","",""
+"","1627","@smoke homepage headers verfication","chromium","2027-01-01","passed","2027-01-01","","Hometest.spec.ts","",""
+"","1621","@smoke login with valid credentials","chromium","2027-01-01","passed","2027-01-01","","Loginfixtest.spec.ts","",""
+"","791","@smoke verify forgottenpassword link exists","chromium","2027-01-01","passed","2027-01-01","","Loginfixtest.spec.ts","",""
+"","1818","@smoke logout link verification","chromium","2027-01-01","passed","2027-01-01","","Hometest.spec.ts","",""
+"","2196","@smoke homepage title verfication","chromium","2027-01-01","passed","2027-01-01","","Hometest.spec.ts","",""
+"","2374","@smoke fixtures using data driven login with invalid credentials","chromium","2027-01-01","passed","2027-01-01","","Loginfixtest.spec.ts","",""

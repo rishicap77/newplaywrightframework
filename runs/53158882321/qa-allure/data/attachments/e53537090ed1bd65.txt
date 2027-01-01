@@ -1,0 +1,4 @@
+[
+  { product: 'macbook', price: 100000 },
+  { product: 'iphone', price: 88888 }
+]

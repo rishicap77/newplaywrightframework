@@ -1,0 +1,72 @@
+[
+  {
+    id: 8750324,
+    name: 'Rahul Das',
+    email: 'rahul_das_95450@naidu.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750323,
+    name: 'Ravi Mishra',
+    email: 'ravi_mishra_64617@agarwal.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750322,
+    name: 'Arjun Nair',
+    email: 'arjun_nair_51104@chopra.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8750321,
+    name: 'joy simon 2',
+    email: 'joysimon21798816900027@yopmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750320,
+    name: 'rishi 123',
+    email: 'rishi1798816899459@use.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750318,
+    name: 'joy simon 2',
+    email: 'joysimon21798816897123@yopmail.com',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8750317,
+    name: 'joy simon 2',
+    email: 'joysimon21798816896052@yopmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8749586,
+    name: 'Sita Gupta',
+    email: 'sita_gupta_21437@agarwal.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8749585,
+    name: 'Diya Chopra',
+    email: 'diya_chopra_8044@joshi.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8749583,
+    name: 'Atharv Gupta',
+    email: 'atharv_gupta_45095@bose.example',
+    gender: 'male',
+    status: 'active'
+  }
+]
