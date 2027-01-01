@@ -420,7 +420,7 @@ jobs:
             echo "overall=❌ SOME FAILURES" >> $GITHUB_OUTPUT
           fi
 
-          REPORT_BASE="https://rishicap77.github.io/opencartapiwebautomationframework/runs/${{ github.run_id }}"
+          REPORT_BASE="https://rishicap77.github.io/newplaywrightframework/runs/${{ github.run_id }}"
           echo "report_url=${REPORT_BASE}" >> $GITHUB_OUTPUT
 
       - name: Download All Reports
